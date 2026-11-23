@@ -14,4 +14,4 @@ jobs:
           curl --fail --silent --show-error \
             -H "apikey: ${{ secrets.SUPABASE_ANON_KEY }}" \
             -H "Authorization: Bearer ${{ secrets.SUPABASE_ANON_KEY }}" \
-            "${{ secrets.SUPABASE_URL }}/rest/v1/YOUR_TABLE?select=*&limit=1"
+            "${{ secrets.SUPABASE_URL }}/rest/v1/keepalive?select=*&limit=1"
